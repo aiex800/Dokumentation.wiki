@@ -1,0 +1,1 @@
+NY-Virtuell dator-Generation 2-start minne 3000, inte dynamiskt minne-Standardväxel-40 GB-Välj iso fil-Skriva in produktnyckeln-välj alternativet med skrivbordsmijö- Installera bara Windows-ny,värställ-Lösen Elochenergi@123
